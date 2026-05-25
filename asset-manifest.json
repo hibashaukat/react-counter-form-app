@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-counter-form-app/static/css/main.b96fe566.css",
+    "main.js": "/react-counter-form-app/static/js/main.db6f5cd9.js",
+    "index.html": "/react-counter-form-app/index.html",
+    "main.b96fe566.css.map": "/react-counter-form-app/static/css/main.b96fe566.css.map",
+    "main.db6f5cd9.js.map": "/react-counter-form-app/static/js/main.db6f5cd9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b96fe566.css",
+    "static/js/main.db6f5cd9.js"
+  ]
+}
