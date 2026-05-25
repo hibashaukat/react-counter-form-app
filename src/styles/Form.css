@@ -1,0 +1,103 @@
+/* ── Form.css ── Form card styles ── */
+
+.form-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.form-input {
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 15px;
+  color: #1e293b;
+  outline: none;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.form-input:focus {
+  border-color: #4f46e5;
+}
+
+.error-msg {
+  color: #ef4444;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.submit-btn {
+  background-color: #22c55e;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 4px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.submit-btn:hover {
+  opacity: 0.88;
+}
+
+/* Success message */
+.success-box {
+  text-align: center;
+  padding: 10px;
+}
+
+.success-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #16a34a;
+  margin-bottom: 12px;
+}
+
+.success-detail {
+  font-size: 15px;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.reset-btn {
+  background-color: #94a3b8;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.reset-btn:hover {
+  opacity: 0.88;
+}
